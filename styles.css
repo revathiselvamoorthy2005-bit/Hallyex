@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+/* Header */
+h2 {
+  padding: 15px;
+  background: #2c3e50;
+  color: white;
+  margin: 0;
+}
+
+/* Button */
+button {
+  padding: 10px 15px;
+  margin: 10px;
+  border: none;
+  background: #3498db;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+/* Config Panel */
+.config-panel {
+  background: #ffffff;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Widget Card */
+.widget {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  height: 100%;
+}
+
+.widget h4 {
+  margin-bottom: 10px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th {
+  background: #3498db;
+  color: white;
+  padding: 5px;
+}
+
+table td {
+  padding: 5px;
+  text-align: center;
+}
+
+/* KPI */
+.kpi {
+  text-align: center;
+}
+
+.kpi h2 {
+  color: #27ae60;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  h2 {
+    font-size: 18px;
+  }
+}
